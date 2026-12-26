@@ -55,4 +55,4 @@ function props(name, list, tint) {
     list.forEach((p, i) => { const s = p[3] || 1; M4.compose(new THREE.Vector3(p[0], p[4] || 0, p[1]), q.setFromEuler(e.set(p[5] || 0, p[2] || 0, p[6] || 0, 'YXZ')), new THREE.Vector3(s, s, s)).multiply(o.matrixWorld); im.setMatrixAt(i, M4); if (tint) im.setColorAt(i, new THREE.Color(tint[i % tint.length])); }); im.computeBoundingSphere(); world.add(im); });
 }
 function canvasTex(w, h, draw) { const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t; }
-const FONT = '"Rammetto One", "Arial Black", sans-serif';
+const FONT = 'Archivo, "Arial Black", sans-serif';

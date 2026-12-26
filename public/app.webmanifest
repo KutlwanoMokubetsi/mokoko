@@ -1,1 +1,1 @@
-{ "name": "Mokoko", "short_name": "Mokoko", "description": "Hide. Run. Don’t get egged.", "start_url": "/", "display": "fullscreen", "background_color": "#f2b632", "theme_color": "#b7322a", "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }] }
+{ "name": "Mokoko", "short_name": "Mokoko", "description": "Hide. Run. Don’t get egged.", "start_url": "/", "display": "fullscreen", "background_color": "#6a3fc4", "theme_color": "#6a3fc4", "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }] }
