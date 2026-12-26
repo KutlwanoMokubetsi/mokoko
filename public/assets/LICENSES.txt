@@ -62,3 +62,12 @@ CC-BY: https://creativecommons.org/licenses/by/3.0/  CC0: https://creativecommon
 Also CC0: crunches by cogitollc, squishes and wet impacts from OpenGameArt (squish-sounds-effects; qubodup, 8 wet squish slurp impacts), children's voices by Yaroslav_Novikov, crunchy bite and light switch (OpenGameArt), throws and plastic by BB (Lavender CC0 sounds), impacts by Kenney, eating from 80 CC0 creature SFX.
 
 cannon-es, MIT
+
+Voices
+------
+assets/voices.mp3: voices recorded for Mokoko by its maker, tuned and mixed for the game.
+
+Menu music and button sounds
+----------------------------
+assets/menu.mp3, assets/ui.mp3: composed and mixed for Mokoko. Instruments (kalimba, marimba, balafon, vibraphone, ocarina, percussion) from the
+Versilian Community Sample Library, https://github.com/sgossner/VCSL, CC0 1.0 public domain dedication.
