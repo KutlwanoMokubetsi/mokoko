@@ -80,7 +80,7 @@ claude-share{--claude-height:48px;--claude-background:#f2b632;--claude-color:#25
 <style>#rl{list-style:none;margin:14px 0 0;padding:0}#rl li{display:grid;grid-template-columns:22px 1fr 1.4fr auto;gap:10px;align-items:center;padding:7px 8px;border-radius:7px}#rl li.me{background:var(--yolk)}#rl i{width:22px;height:22px;border-radius:50%}#rl strong{font-size:20px}#rn{margin:8px 0 0}</style>
 <section id="result" class="card" hidden><div><h2 id="rt">Round 1 of 5</h2><p id="rn"></p><ul id="rl"></ul><div class="row"><button id="next" class="go">Next round</button></div></div></section>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js","cannon-es":"https://cdn.jsdelivr.net/npm/cannon-es@0.20.0/dist/cannon-es.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.186.1/examples/jsm/"}}</script>
-<script>addEventListener('error',e=>{const l=document.getElementById('lt');if(l&&(e.target.tagName=='SCRIPT'||e.message))l.textContent='The 3D engine didn’t load. Check your connection and reload.'},true)</script>
+<script>addEventListener('error',e=>{const l=document.getElementById('lt');if(l&&(e.target.tagName=='SCRIPT'||e.message))l.textContent=/webgl/i.test(e.message||'')?'This browser can’t show 3D. Open the link in Chrome or Safari, with hardware acceleration on.':'The 3D engine didn’t load. Check your connection and reload.'},true)</script>
 <script type="module">
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';

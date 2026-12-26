@@ -5,6 +5,7 @@ python3 - <<'P'
 k=open('index.html').read()
 k=k.replace('<link rel="stylesheet" href="https://fonts','<link rel="manifest" href="app.webmanifest"><meta name="theme-color" content="#b7322a"><meta name="description" content="Hide and seek, kasi style. Hide. Run. Don’t get egged."><meta property="og:title" content="Mokoko"><meta property="og:description" content="Come play! Hide. Run. Don’t get egged."><meta property="og:image" content="%ORIGIN%/thumb.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">\n<link rel="stylesheet" href="https://fonts',1)
 k=k.replace('Clips are saved with the game, so anyone you share it with hears them.','Clips stay on this device.').replace('The Claude phone app blocks it, so open the game in Chrome or Safari, or use','Allow it for this site in your browser settings, or use')
+k=k.replace('https://cdn.jsdelivr.net/npm/three@0.186.1/','./lib/').replace('https://cdn.jsdelivr.net/npm/cannon-es@0.20.0/dist/cannon-es.js','./lib/cannon-es.js'); assert 'jsdelivr' not in k
 open('/home/claude/web/public/index.html','w').write(k)
 P
 rsync -a --delete assets icon.png thumb.jpg /home/claude/web/public/ 2>/dev/null || cp -r assets icon.png thumb.jpg /home/claude/web/public/
