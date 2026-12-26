@@ -1,0 +1,64 @@
+Mokoko: third-party assets
+
+Characters, animals and motion capture: Microsoft Rocketbox (https://github.com/microsoft/Microsoft-Rocketbox)
+Textures resized, some recoloured; animations trimmed.
+
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+Textures, props, trees and skies: Poly Haven (https://polyhaven.com), CC0 1.0
+
+"American pickup truck" (https://skfb.ly/oYJup) by local.yany, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Geometry and textures reduced.
+
+three.js, MIT, (c) 2010-2026 three.js authors
+
+SOUND
+All sounds are recordings; trimmed, levelled and some layered. From Freesound, via the ESC-50 collection (each clip under its own licence):
+- clucking_chicken.wav (http://www.freesound.org/people/pillonoise/sounds/164216/) by pillonoise [CC-BY]
+- 20110503_clucking.04.wav (http://www.freesound.org/people/dobroide/sounds/120586/) by dobroide [CC-BY]
+- 20110503_clucking.05.wav (http://www.freesound.org/people/dobroide/sounds/120587/) by dobroide [CC-BY]
+- Two Chickens "Talking" (http://www.freesound.org/people/SquaredGlasses/sounds/253649/) by SquaredGlasses [CC-BY]
+- Angry Bird.wav (http://www.freesound.org/people/Grigore/sounds/127109/) by Grigore [CC-BY]
+- excited chickens (http://www.freesound.org/people/Setuniman/sounds/178096/) by Setuniman [CC-BY]
+- Child Laughing (wav file) (http://www.freesound.org/people/OBXJohn/sounds/242932/) by OBXJohn [CC-BY]
+- Chickens in the hen house, in a farm in the south of Patagonia (http://www.freesound.org/people/felix.blume/sounds/187549/) by felix.blume [CC0]
+- Polish hen cackling.wav (http://www.freesound.org/people/eksaa/sounds/232495/) by eksaa [CC0]
+- Rooster - Crow 2 - 96kHz.wav (http://www.freesound.org/people/JarredGibb/sounds/233160/) by JarredGibb [CC0]
+- rooster_crows_outside.aif (http://www.freesound.org/people/jsbarrett/sounds/200339/) by jsbarrett [CC0]
+- footsteps - gravel pavement.wav (http://www.freesound.org/people/soundmary/sounds/117627/) by soundmary [CC0]
+- 01-21 Footsteps, sneakers on gravel and leaves.wav (http://www.freesound.org/people/MentalSanityOff/sounds/218304/) by MentalSanityOff [CC0]
+- Footsteps in Factory Hall on Wood and Concrete.wav (http://www.freesound.org/people/RutgerMuller/sounds/155858/) by RutgerMuller [CC0]
+- Young girl laughing uncontrollably.mp3 (http://www.freesound.org/people/caculo/sounds/164243/) by caculo [CC0]
+- cheering and clapping crowd 1 (http://www.freesound.org/people/AlaskaRobotics/sounds/221568/) by AlaskaRobotics [CC0]
+- cheering and clapping crowd 2 (http://www.freesound.org/people/AlaskaRobotics/sounds/221567/) by AlaskaRobotics [CC0]
+- Clap.mp3 (http://www.freesound.org/people/therabidfrog/sounds/76408/) by therabidfrog [CC0]
+- Dog barking at night (nice reflection).wav (http://www.freesound.org/people/rickyjezz/sounds/122104/) by rickyjezz [CC0]
+- 120218_01 car horn (2).wav (http://www.freesound.org/people/toiletrolltube/sounds/175855/) by toiletrolltube [CC0]
+- bird chirps4.wav (http://www.freesound.org/people/keweldog/sounds/182795/) by keweldog [CC0]
+- binaural-birds-06-05-2013.flac (http://www.freesound.org/people/dwareing/sounds/187769/) by dwareing [CC0]
+- Soft, Chilled Crickets Field Recording (http://www.freesound.org/people/rayjensen/sounds/202749/) by rayjensen [CC0]
+CC-BY: https://creativecommons.org/licenses/by/3.0/  CC0: https://creativecommons.org/publicdomain/zero/1.0/
+
+Also CC0: crunches by cogitollc, squishes and wet impacts from OpenGameArt (squish-sounds-effects; qubodup, 8 wet squish slurp impacts), children's voices by Yaroslav_Novikov, crunchy bite and light switch (OpenGameArt), throws and plastic by BB (Lavender CC0 sounds), impacts by Kenney, eating from 80 CC0 creature SFX.
+
+cannon-es, MIT
